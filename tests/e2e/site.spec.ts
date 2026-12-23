@@ -137,29 +137,29 @@ test.describe("Ashritha Supermarket static site acceptance", () => {
     await page.goto("/");
     await page.screenshot({
       path: "docs/screenshots/desktop-home.png",
-      fullPage: true,
+      fullPage: false,
     });
     await page.goto("/departments/");
     await page.screenshot({
       path: "docs/screenshots/desktop-departments.png",
-      fullPage: true,
+      fullPage: false,
     });
     await page.goto("/stores/");
     await page.screenshot({
       path: "docs/screenshots/desktop-stores.png",
-      fullPage: true,
+      fullPage: false,
     });
 
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/");
     await page.screenshot({
       path: "docs/screenshots/mobile-home.png",
-      fullPage: true,
+      fullPage: false,
     });
     await page.goto("/stores/");
     await page.screenshot({
       path: "docs/screenshots/mobile-stores.png",
-      fullPage: true,
+      fullPage: false,
     });
   });
 });
