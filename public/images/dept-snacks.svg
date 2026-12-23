@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#F5EFE2"/>
+  <circle cx="400" cy="290" r="175" fill="#FFFAEF" stroke="#E2D6BD" stroke-width="4"/>
+  <!-- Savoury spiral / murukku motifs -->
+  <circle cx="345" cy="255" r="44" stroke="#D98A4E" stroke-width="14" stroke-dasharray="10 4"/>
+  <circle cx="455" cy="255" r="44" stroke="#FFBF38" stroke-width="14" stroke-dasharray="10 4"/>
+  <circle cx="400" cy="348" r="46" stroke="#C87539" stroke-width="14" stroke-dasharray="10 4"/>
+  <!-- Tea cup accent -->
+  <rect x="570" y="340" width="95" height="90" rx="18" fill="#14583F"/>
+  <path d="M665 360H685C698 360 708 370 708 383C708 396 698 406 685 406H665" stroke="#14583F" stroke-width="10"/>
+</svg>

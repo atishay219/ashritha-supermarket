@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <rect width="960" height="640" fill="#EAF2EC"/>
+  <rect x="70" y="70" width="820" height="500" rx="28" fill="#FFFAEF"/>
+  <!-- Clean aisle shelving left & right -->
+  <rect x="130" y="150" width="240" height="340" rx="18" fill="#F2E8D2"/>
+  <rect x="150" y="210" width="200" height="14" rx="7" fill="#14583F"/>
+  <rect x="150" y="310" width="200" height="14" rx="7" fill="#14583F"/>
+  <rect x="150" y="410" width="200" height="14" rx="7" fill="#14583F"/>
+  <rect x="590" y="150" width="240" height="340" rx="18" fill="#F2E8D2"/>
+  <rect x="610" y="210" width="200" height="14" rx="7" fill="#14583F"/>
+  <rect x="610" y="310" width="200" height="14" rx="7" fill="#14583F"/>
+  <rect x="610" y="410" width="200" height="14" rx="7" fill="#14583F"/>
+  <!-- Open sunlit aisle -->
+  <path d="M405 490L455 150H505L555 490H405Z" fill="#FFF4D6"/>
+  <circle cx="480" cy="125" r="36" fill="#FFBF38" fill-opacity="0.45"/>
+</svg>

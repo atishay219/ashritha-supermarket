@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#FFF3D8"/>
+  <circle cx="170" cy="140" r="85" fill="#FFBF38" fill-opacity="0.22"/>
+  <!-- Burlap sack -->
+  <path d="M220 200C220 175 245 160 275 160H385C415 160 440 175 440 200L465 440C465 462 447 480 425 480H235C213 480 195 462 195 440L220 200Z" fill="#D8BC8E"/>
+  <ellipse cx="330" cy="185" rx="95" ry="32" fill="#FFFDF7"/>
+  <!-- Rice grains texture -->
+  <ellipse cx="300" cy="182" rx="10" ry="4" transform="rotate(-18 300 182)" fill="#E6DEC8"/>
+  <ellipse cx="332" cy="176" rx="10" ry="4" transform="rotate(12 332 176)" fill="#E6DEC8"/>
+  <ellipse cx="362" cy="186" rx="10" ry="4" transform="rotate(-8 362 186)" fill="#E6DEC8"/>
+  <!-- Ceramic bowl of golden toor dal -->
+  <path d="M430 340H650C650 412 601 468 540 468C479 468 430 412 430 340Z" fill="#14583F"/>
+  <ellipse cx="540" cy="340" rx="110" ry="26" fill="#FFBF38"/>
+  <!-- Small bowl of red lentils -->
+  <path d="M130 385H290C290 435 254 474 210 474C166 474 130 435 130 385Z" fill="#192E25"/>
+  <ellipse cx="210" cy="385" rx="80" ry="20" fill="#B63824"/>
+</svg>

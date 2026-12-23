@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --color-leaf: #14583f;
+  --color-leaf-dark: #0e402d;
+  --color-leaf-soft: #eaf2ec;
+  --color-cream: #fffaef;
+  --color-cream-warm: #f7f0df;
+  --color-mango: #ffbf38;
+  --color-mango-soft: #fff2d2;
+  --color-tomato: #b63824;
+  --color-tomato-soft: #fbe9e6;
+  --color-ink: #192e25;
+  --color-ink-muted: #455950;
+  --color-border: #e4dac4;
+
+  --font-heading: "Nunito", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    font-size: 16px;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: var(--color-ink);
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-mango);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

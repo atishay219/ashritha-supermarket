@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#EAF2EC"/>
+  <circle cx="620" cy="130" r="95" fill="#FFBF38" fill-opacity="0.25"/>
+  <!-- Woven basket -->
+  <path d="M180 340H620L575 470C569 488 552 500 533 500H267C248 500 231 488 225 470L180 340Z" fill="#D4B483"/>
+  <rect x="165" y="320" width="470" height="28" rx="14" fill="#C29C63"/>
+  <!-- Leafy greens -->
+  <path d="M235 320C215 245 265 180 330 205C350 245 320 305 265 320H235Z" fill="#14583F"/>
+  <path d="M295 320C290 225 365 170 415 220C425 270 375 315 325 320H295Z" fill="#237A57"/>
+  <!-- Tomatoes -->
+  <circle cx="435" cy="285" r="46" fill="#B63824"/>
+  <circle cx="515" cy="292" r="42" fill="#CA4631"/>
+  <path d="M435 239C427 228 416 226 408 232C420 240 426 244 435 239Z" fill="#14583F"/>
+  <path d="M435 239C443 228 454 226 462 232C450 240 444 244 435 239Z" fill="#14583F"/>
+  <!-- Golden bell pepper / mango -->
+  <ellipse cx="365" cy="298" rx="42" ry="36" fill="#FFBF38"/>
+  <!-- Okra / herbs -->
+  <path d="M540 245C565 190 610 180 620 215C605 255 570 280 540 245Z" fill="#2D8A63"/>
+</svg>

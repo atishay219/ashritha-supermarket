@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#FBEFD7"/>
+  <!-- Oil cruet -->
+  <path d="M235 200C235 170 265 150 275 125V95H325V125C335 150 365 170 365 200V410C365 432 347 450 325 450H275C253 450 235 432 235 410V200Z" fill="#FFBF38" fill-opacity="0.85" stroke="#192E25" stroke-width="3"/>
+  <rect x="272" y="80" width="56" height="22" rx="8" fill="#14583F"/>
+  <!-- Spice bowls -->
+  <circle cx="485" cy="240" r="68" fill="#192E25"/>
+  <circle cx="485" cy="240" r="54" fill="#FFBF38"/>
+  <circle cx="605" cy="365" r="62" fill="#14583F"/>
+  <circle cx="605" cy="365" r="48" fill="#B63824"/>
+  <circle cx="455" cy="395" r="56" fill="#D4B483"/>
+  <circle cx="455" cy="395" r="42" fill="#14583F"/>
+  <!-- Curry leaf sprig -->
+  <path d="M555 150C595 165 620 205 615 245" stroke="#14583F" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="580" cy="175" rx="18" ry="9" transform="rotate(-30 580 175)" fill="#14583F"/>
+  <ellipse cx="602" cy="202" rx="18" ry="9" transform="rotate(-15 602 202)" fill="#237A57"/>
+</svg>

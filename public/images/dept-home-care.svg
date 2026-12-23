@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#E9F0EC"/>
+  <rect x="130" y="405" width="540" height="32" rx="16" fill="#D2DFD7"/>
+  <!-- Amber glass bottle -->
+  <rect x="235" y="190" width="110" height="215" rx="26" fill="#C97B36"/>
+  <rect x="270" y="145" width="40" height="50" rx="8" fill="#192E25"/>
+  <path d="M290 145V120H325" stroke="#192E25" stroke-width="8" stroke-linecap="round"/>
+  <!-- Folded cotton towels -->
+  <rect x="395" y="325" width="210" height="40" rx="14" fill="#FFFAEF" stroke="#D5CBB7" stroke-width="2"/>
+  <rect x="405" y="280" width="190" height="40" rx="14" fill="#FFF3D8" stroke="#D5CBB7" stroke-width="2"/>
+  <rect x="420" y="235" width="160" height="40" rx="14" fill="#14583F"/>
+</svg>

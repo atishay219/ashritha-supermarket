@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#F7F0DF"/>
+  <rect x="60" y="70" width="1080" height="660" rx="36" fill="#FFFAEF" stroke="#E5DBC3" stroke-width="2"/>
+  <!-- Warm architectural arches -->
+  <path d="M140 660V300C140 200.589 220.589 120 320 120C419.411 120 500 200.589 500 300V660H140Z" fill="#EAF2EC"/>
+  <path d="M550 660V280C550 180.589 630.589 100 730 100C829.411 100 910 180.589 910 280V660H550Z" fill="#FFF2D2"/>
+  <rect x="960" y="180" width="120" height="480" rx="24" fill="#F2E8D2"/>
+  <!-- Produce display crate left -->
+  <rect x="175" y="450" width="290" height="170" rx="18" fill="#D4B483"/>
+  <rect x="190" y="468" width="260" height="28" rx="8" fill="#C49F68"/>
+  <rect x="190" y="510" width="260" height="28" rx="8" fill="#C49F68"/>
+  <rect x="190" y="552" width="260" height="28" rx="8" fill="#C49F68"/>
+  <!-- Fresh produce shapes -->
+  <circle cx="245" cy="430" r="38" fill="#14583F"/>
+  <circle cx="295" cy="422" r="42" fill="#237A57"/>
+  <circle cx="355" cy="432" r="34" fill="#B63824"/>
+  <circle cx="405" cy="426" r="32" fill="#FFBF38"/>
+  <path d="M275 378C295 340 335 345 345 385C315 395 288 395 275 378Z" fill="#1E6B4D"/>
+  <!-- Central pantry shelves -->
+  <rect x="585" y="250" width="290" height="18" rx="9" fill="#14583F"/>
+  <rect x="585" y="370" width="290" height="18" rx="9" fill="#14583F"/>
+  <rect x="585" y="490" width="290" height="18" rx="9" fill="#14583F"/>
+  <!-- Jars and vessels on shelves -->
+  <rect x="610" y="182" width="52" height="68" rx="14" fill="#FFBF38"/>
+  <rect x="616" y="170" width="40" height="14" rx="5" fill="#192E25"/>
+  <rect x="682" y="192" width="48" height="58" rx="12" fill="#D98A4E"/>
+  <rect x="688" y="180" width="36" height="14" rx="5" fill="#192E25"/>
+  <rect x="752" y="176" width="58" height="74" rx="16" fill="#237A57"/>
+  <rect x="760" y="164" width="42" height="14" rx="5" fill="#192E25"/>
+  <!-- Middle shelf -->
+  <path d="M610 370C610 332 642 308 674 308C706 308 738 332 738 370H610Z" fill="#B63824"/>
+  <rect x="764" y="302" width="84" height="68" rx="14" fill="#F2E4C8" stroke="#192E25" stroke-width="3"/>
+  <!-- Bottom shelf baskets -->
+  <rect x="605" y="428" width="110" height="62" rx="14" fill="#D4B483"/>
+  <rect x="740" y="428" width="110" height="62" rx="14" fill="#D4B483"/>
+  <circle cx="660" cy="422" r="24" fill="#FFBF38"/>
+  <circle cx="795" cy="422" r="24" fill="#237A57"/>
+  <!-- Warm sunlight circle accent -->
+  <circle cx="965" cy="150" r="64" fill="#FFBF38" fill-opacity="0.28"/>
+  <circle cx="965" cy="150" r="36" fill="#FFBF38" fill-opacity="0.5"/>
+  <!-- Floor line -->
+  <line x1="100" y1="660" x2="1100" y2="660" stroke="#192E25" stroke-width="3" stroke-opacity="0.18"/>
+</svg>

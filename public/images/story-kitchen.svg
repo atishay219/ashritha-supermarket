@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <rect width="960" height="640" fill="#FFF7E4"/>
+  <!-- Warm table surface -->
+  <rect x="60" y="60" width="840" height="520" rx="32" fill="#FFFAEF" stroke="#E5DAC2" stroke-width="2"/>
+  <!-- Tomato pappu bowl -->
+  <circle cx="310" cy="310" r="145" fill="#14583F"/>
+  <circle cx="310" cy="310" r="118" fill="#FFBF38"/>
+  <circle cx="280" cy="285" r="24" fill="#B63824"/>
+  <circle cx="345" cy="330" r="20" fill="#B63824"/>
+  <ellipse cx="328" cy="272" rx="14" ry="7" transform="rotate(-25 328 272)" fill="#14583F"/>
+  <!-- Lemon rice bowl -->
+  <circle cx="645" cy="250" r="115" fill="#192E25"/>
+  <circle cx="645" cy="250" r="95" fill="#FFE07D"/>
+  <circle cx="615" cy="235" r="8" fill="#D4883B"/>
+  <circle cx="668" cy="265" r="8" fill="#D4883B"/>
+  <ellipse cx="665" cy="222" rx="13" ry="6" transform="rotate(20 665 222)" fill="#14583F"/>
+  <!-- Upma bowl -->
+  <circle cx="620" cy="445" r="90" fill="#D4B483"/>
+  <circle cx="620" cy="445" r="72" fill="#F9F1DF"/>
+  <circle cx="600" cy="435" r="7" fill="#B63824"/>
+  <circle cx="635" cy="455" r="7" fill="#237A57"/>
+</svg>

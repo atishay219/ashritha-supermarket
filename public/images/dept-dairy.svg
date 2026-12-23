@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" fill="#F4F1E8"/>
+  <rect x="90" y="390" width="620" height="44" rx="22" fill="#E3DAC6"/>
+  <!-- Glass milk bottle -->
+  <path d="M250 185C250 165 268 155 275 135V105H345V135C352 155 370 165 370 185V400C370 416 357 428 341 428H279C263 428 250 416 250 400V185Z" fill="#FFFAEF" stroke="#14583F" stroke-width="4"/>
+  <rect x="268" y="92" width="84" height="20" rx="8" fill="#14583F"/>
+  <path d="M258 240H362V398C362 410 352 420 340 420H280C268 420 258 410 258 398V240Z" fill="#FFFDF8"/>
+  <!-- Curd bowl -->
+  <path d="M420 310H640C640 375 591 428 530 428C469 428 420 375 420 310Z" fill="#D98A4E"/>
+  <ellipse cx="530" cy="310" rx="110" ry="26" fill="#FFFAEF"/>
+  <circle cx="530" cy="306" r="14" fill="#FFBF38"/>
+  <!-- Paneer cubes -->
+  <rect x="445" y="210" width="54" height="54" rx="10" fill="#FFFAEF" stroke="#E0D5BE" stroke-width="3"/>
+  <rect x="512" y="225" width="48" height="48" rx="10" fill="#FFFAEF" stroke="#E0D5BE" stroke-width="3"/>
+</svg>
